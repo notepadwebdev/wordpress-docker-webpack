@@ -83,6 +83,11 @@ button {
   font-size: var(--f-md);
 }
 
+p, li, dd {
+  text-wrap: pretty;
+  max-width: 65ch;
+}
+
 small,
 .small {
   font-family: var(--f-body), sans-serif;
@@ -91,4 +96,8 @@ small,
 
 .f-caps {
   text-transform: uppercase;
+}
+
+[contenteditable="true"] {
+  text-wrap: stable;
 }
