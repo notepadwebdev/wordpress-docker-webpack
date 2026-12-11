@@ -60,7 +60,7 @@ yarn.lock
 
 # Composer
 vendor/
-!wp-content/themes/techonomy/src/js/vendor
+!wp-content/themes/*/src/js/vendor
 composer.lock
 auth.json
 
