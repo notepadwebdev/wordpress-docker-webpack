@@ -20,9 +20,9 @@
         echo '</div>';
         break;
 
-      case 'button_layout':
+      case 'ctas_layout':
         echo '<div class="flexible-content__cta animate-on-enter">';
-        get_template_part('template-parts/components/cta-link', null, $row['cta']);
+        get_template_part('template-parts/components/cta-list', null, $row);
         echo '</div>';
         break;
 

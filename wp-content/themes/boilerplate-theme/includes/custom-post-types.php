@@ -61,6 +61,5 @@
 //     'graphql_plural_name' => 'products',
 //   );
 //   register_post_type('products' , $args);
-//   flush_rewrite_rules();
 // }
 ?>

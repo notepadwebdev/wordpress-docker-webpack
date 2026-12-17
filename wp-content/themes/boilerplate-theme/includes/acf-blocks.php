@@ -20,7 +20,7 @@ function theme_block_categories( $categories, $post ) {
       array(
         'slug' => 'custom-blocks',
         'title' => __( 'Custom Blocks', 'custom-blocks' ),
-        'icon'  => 'arrow-right-alt2',
+        'icon'  => 'block-default',
       ),
       array(
         'slug' => 'archive-blocks',

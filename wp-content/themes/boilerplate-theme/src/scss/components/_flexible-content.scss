@@ -10,33 +10,33 @@
   *   Transitions.
   */
   @media (prefers-reduced-motion: no-preference) {
-    #body-wrap & {
+    // #body-wrap & {
 
-      &__image,
-      &__video {
-        @include mixins.fade-in();
-      }
+    //   &__image,
+    //   &__video {
+    //     @include mixins.fade-in();
+    //   }
 
-      &__cta {
-        @include mixins.fade-up();
-      }
+    //   &__cta {
+    //     @include mixins.fade-up();
+    //   }
       
-      &__wysiwyg {
-        > .wysiwyg {
-          * {
-            opacity: 1;
-            transform: translateY(0);
-            transition: opacity .3s, transform 0.6s cubic-bezier(.24,.84,.37,.99);
+    //   &__wysiwyg {
+    //     > .wysiwyg {
+    //       * {
+    //         opacity: 1;
+    //         transform: translateY(0);
+    //         transition: opacity .3s, transform 0.6s cubic-bezier(.24,.84,.37,.99);
 
-            @include mixins.delay-children(40, 0.1s);
-          }
-        }
+    //         @include mixins.delay-children(40, 0.1s);
+    //       }
+    //     }
 
-        &.animate-on-enter > .wysiwyg > * {
-          opacity: 0;
-          transform: translateY(60px);
-        }
-      }
-    }
+    //     &.animate-on-enter > .wysiwyg > * {
+    //       opacity: 0;
+    //       transform: translateY(60px);
+    //     }
+    //   }
+    // }
   }
 }
